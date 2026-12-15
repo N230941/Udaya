@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+
+  <rect width="64" height="64" rx="13" fill="#F8EDDA"/>
+
+  <!-- Rising Sun -->
+  <path d="M15 32 A17 17 0 0 1 49 32"
+        fill="#E9A02D"/>
+
+  <!-- Sun rays -->
+  <g stroke="#D88920" stroke-width="3" stroke-linecap="round">
+    <path d="M32 7 V12"/>
+    <path d="M17 13 L20 17"/>
+    <path d="M47 13 L44 17"/>
+    <path d="M8 27 L14 28"/>
+    <path d="M56 27 L50 28"/>
+  </g>
+
+  <!-- Open Book -->
+  <path d="M7 31 Q20 27 32 37 Q44 27 57 31
+           L57 52 Q44 48 32 57
+           Q20 48 7 52 Z"
+        fill="#7B3F24"/>
+
+  <path d="M11 35 Q22 33 30 40 V52
+           Q21 45 11 47 Z"
+        fill="#FFF5E6"/>
+
+  <path d="M53 35 Q42 33 34 40 V52
+           Q43 45 53 47 Z"
+        fill="#FFF5E6"/>
+
+  <path d="M32 39 V56"
+        stroke="#7B3F24"
+        stroke-width="2"/>
+
+</svg>

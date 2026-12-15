@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="UDAYA - A beautiful collection of Telugu novels, classical stories and reader favourites.">
+
+    <title>UDAYA | Telugu Bookstore</title>
+
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- JavaScript File -->
+    <script src="js/script.js" defer></script>
+
+    <!-- Website Icon -->
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header" id="top">
+
+        <nav class="navbar container">
+
+            <a href="#home" class="brand">UDAYA<span>.</span></a>
+
+            <div class="nav-links">
+                <a href="#classics">Classics</a>
+                <a href="#favourites">Favourites</a>
+                <a href="#genres">Genres</a>
+                <a href="#about">About Us</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="nav-actions">
+                <a href="#classics" class="cart-pill">
+                    Cart (<span id="cart-count">0</span>)
+                </a>
+
+                <button class="icon-button" id="theme-toggle" type="button">
+                    ◐
+                </button>
+
+                <button class="menu-button" id="menu-toggle" type="button">
+                    ☰
+                </button>
+            </div>
+
+        </nav>
+
+        <!-- SEARCH BAR -->
+        <div class="search-strip container">
+
+            <label class="search-box">
+                <span>⌕</span>
+                <input
+                    type="search"
+                    id="book-search"
+                    placeholder="Search for Telugu books..."
+                    aria-label="Search for books">
+            </label>
+
+            <span class="search-hint">
+                A quiet corner for stories that stay.
+            </span>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero container" id="home">
+
+            <div class="hero-copy">
+
+                <p class="eyebrow" id="greeting">
+                    WELCOME TO UDAYA
+                </p>
+
+                <h1>
+                    కొన్ని కథలు<br>
+                    <em>మనతోనే ఉంటాయి.</em>
+                </h1>
+
+                <p class="hero-description">
+                    A little world of Telugu novels, timeless characters
+                    and stories worth returning to.
+                </p>
+
+                <a href="#classics" class="primary-button">
+                    Explore the collection ↗
+                </a>
+
+            </div>
+
+            <div class="hero-image-wrap">
+
+                <img
+                    class="hero-image"
+                    src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1100&q=85"
+                    alt="Beautiful library filled with bookshelves">
+
+                <div class="image-note">
+                    చదువు · ఊహ · అనుభూతి
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CLASSICAL NOVELS -->
+        <section class="book-section section container" id="classics">
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="eyebrow">TIMELESS STORIES</p>
+                    <h2>Classical Novels</h2>
+                </div>
+
+                <p>
+                    Stories that have travelled through generations.
+                </p>
+
+            </div>
+
+            <div class="book-grid" id="classic-books">
+                <!-- Books are displayed using JavaScript -->
+            </div>
+
+        </section>
+
+
+        <!-- ALL-TIME FAVOURITES -->
+        <section class="book-section section soft-section" id="favourites">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <p class="eyebrow">READER'S CORNER</p>
+                        <h2>All-Time Favourites</h2>
+                    </div>
+
+                    <p>
+                        Some books feel like meeting an old friend.
+                    </p>
+
+                </div>
+
+                <div class="book-grid" id="favourite-books">
+                    <!-- Favourite books are displayed using JavaScript -->
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- GENRES -->
+        <section class="section container" id="genres">
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="eyebrow">FIND YOUR NEXT READ</p>
+                    <h2>Explore by Genre</h2>
+                </div>
+
+                <p>
+                    Choose a mood. We'll find a story.
+                </p>
+
+            </div>
+
+            <div class="genre-grid">
+
+                <button class="genre-card" type="button" data-genre="Romance">
+                    <span>♡</span>
+                    <strong>ప్రేమ కథలు</strong>
+                    <small>Romance</small>
+                </button>
+
+                <button class="genre-card" type="button" data-genre="Mystery">
+                    <span>⌕</span>
+                    <strong>రహస్యం</strong>
+                    <small>Mystery</small>
+                </button>
+
+                <button class="genre-card" type="button" data-genre="Philosophy">
+                    <span>✧</span>
+                    <strong>ఆలోచనలు</strong>
+                    <small>Philosophy</small>
+                </button>
+
+                <button class="genre-card" type="button" data-genre="Family">
+                    <span>⌂</span>
+                    <strong>కుటుంబం</strong>
+                    <small>Family</small>
+                </button>
+
+            </div>
+
+            <p class="filter-note" id="filter-note">
+                Choose a genre to find matching books in the collection.
+            </p>
+
+        </section>
+
+
+        <!-- PRICE DETAILS -->
+        <section class="section pricing-section" id="pricing">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <p class="eyebrow">SIMPLE & CLEAR</p>
+                        <h2>Book Prices</h2>
+                    </div>
+
+                    <p>Sample prices for this student project.</p>
+
+                </div>
+
+                <div class="table-wrap">
+
+                    <table>
+
+                        <caption>UDAYA sample book price list</caption>
+
+                        <thead>
+                            <tr>
+                                <th>Collection</th>
+                                <th>Format</th>
+                                <th>Price Range</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>Classical Novels</td>
+                                <td>Paperback</td>
+                                <td>₹180 – ₹320</td>
+                            </tr>
+
+                            <tr>
+                                <td>Reader Favourites</td>
+                                <td>Paperback</td>
+                                <td>₹150 – ₹280</td>
+                            </tr>
+
+                            <tr>
+                                <td>Special Editions</td>
+                                <td>Hardcover</td>
+                                <td>₹350 – ₹550</td>
+                            </tr>
+
+                            <tr>
+                                <td>Gift Combos</td>
+                                <td>2-book Set</td>
+                                <td>₹400 – ₹600</td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FIND US -->
+        <section class="section container find-section" id="find-us">
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="eyebrow">A PLACE FOR READERS</p>
+                    <h2>Find Us</h2>
+                </div>
+
+                <p>Our online shelves are always open.</p>
+
+            </div>
+
+            <div class="map-frame">
+
+                <iframe
+                    title="Sample location in Andhra Pradesh"
+                    src="https://www.openstreetmap.org/export/embed.html?bbox=80.80%2C16.70%2C81.00%2C16.90&amp;layer=mapnik"
+                    loading="lazy">
+                </iframe>
+
+            </div>
+
+            <p class="map-caption">
+                This is a sample map for the lab demonstration.
+            </p>
+
+        </section>
+
+
+        <!-- ABOUT US -->
+        <section class="section about-section" id="about">
+
+            <div class="container about-grid">
+
+                <div>
+                    <p class="eyebrow">A NOTE FROM US</p>
+                    <h2>About UDAYA</h2>
+                </div>
+
+                <div class="about-copy">
+
+                    <p>
+                        UDAYA began with a simple thought:
+                        a good story deserves to find its reader.
+                        We bring together Telugu novels that make us
+                        pause, smile, wonder and feel.
+                    </p>
+
+                    <h3>Why Readers Choose Us</h3>
+
+                    <ul>
+                        <li>A thoughtful collection of Telugu literature.</li>
+                        <li>Stories across different genres and generations.</li>
+                        <li>Clear prices and a simple browsing experience.</li>
+                        <li>A small, reader-first space built with care.</li>
+                    </ul>
+
+                    <h3>How It Works</h3>
+
+                    <ol>
+                        <li>Explore the collection and choose a book.</li>
+                        <li>Add your favourite titles to the cart.</li>
+                        <li>Send an enquiry to place your order.</li>
+                    </ol>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT AND ORDER -->
+        <section class="section container contact-section" id="contact">
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="eyebrow">LET'S TALK BOOKS</p>
+                    <h2>Order & Enquiries</h2>
+                </div>
+
+                <p>Have a title in mind? Send us a note.</p>
+
+            </div>
+
+            <div class="contact-grid">
+
+                <form id="enquiry-form" novalidate>
+
+                    <div class="form-field">
+
+                        <label for="customer-name">Your Name</label>
+
+                        <input
+                            type="text"
+                            id="customer-name"
+                            name="name"
+                            placeholder="Enter your name">
+
+                        <small class="error" id="name-error"></small>
+
+                    </div>
+
+
+                    <div class="form-field">
+
+                        <label for="customer-email">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="customer-email"
+                            name="email"
+                            placeholder="you@example.com">
+
+                        <small class="error" id="email-error"></small>
+
+                    </div>
+
+
+                    <div class="form-field">
+
+                        <label for="customer-message">Your Message</label>
+
+                        <textarea
+                            id="customer-message"
+                            name="message"
+                            rows="4"
+                            placeholder="Tell us which book you're looking for...">
+                        </textarea>
+
+                        <small class="error" id="message-error"></small>
+
+                    </div>
+
+                    <button class="primary-button" type="submit">
+                        Send Enquiry ↗
+                    </button>
+
+                    <p id="form-status" class="form-status"></p>
+
+                </form>
+
+
+                <!-- SOCIAL MEDIA -->
+                <aside class="contact-aside">
+
+                    <h3>Stay Connected</h3>
+
+                    <p>
+                        Follow our little book corner for reading
+                        notes and updates.
+                    </p>
+
+                    <a
+                        class="social-link external-link"
+                        href="https://www.instagram.com/"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        Instagram ↗
+                    </a>
+
+                    <a
+                        class="social-link external-link"
+                        href="https://www.facebook.com/"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        Facebook ↗
+                    </a>
+
+                    <a
+                        class="social-link"
+                        href="mailto:hello@udayabooks.example">
+                        hello@udayabooks.example
+                    </a>
+
+                    <div class="help-note">
+
+                        <strong>Need Help?</strong>
+
+                        <p>
+                            Use the enquiry form and we'll get back to you.
+                            This is a demo form; no message is actually sent.
+                        </p>
+
+                    </div>
+
+                </aside>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="container footer-inner">
+
+            <a href="#top" class="brand footer-brand">
+                UDAYA<span>.</span>
+            </a>
+
+            <p>ప్రతి పుస్తకం ఒక కొత్త ప్రపంచం.</p>
+
+            <a href="#top" class="back-top-link">
+                Back to Top ↑
+            </a>
+
+            <small>
+                © <span id="current-year"></span>
+                UDAYA Bookstore. Made for readers.
+            </small>
+
+        </div>
+
+    </footer>
+
+
+    <!-- BACK TO TOP BUTTON -->
+    <button
+        class="back-to-top"
+        id="back-to-top"
+        type="button"
+        aria-label="Back to top">
+        ↑
+    </button>
+
+
+    <!-- CART MESSAGE -->
+    <div
+        class="cart-message"
+        id="cart-message"
+        role="status"
+        aria-live="polite">
+    </div>
+
+</body>
+</html>
